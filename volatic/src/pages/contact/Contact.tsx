@@ -17,7 +17,7 @@ export const Contact= () =>{
             <label>Name</label>
             <input type="text" placeholder="Your Name" className="contact-name" />
 <br />
-              <label>E-mail</label>
+              <label>e-mail</label>
             <input placeholder="Your E-mail" className="contact-name" />
 <br />
 <label>Messsage</label>
@@ -34,6 +34,8 @@ export const Contact= () =>{
         </div>
    </div>     
 </div>
+
+
 
 
     )
