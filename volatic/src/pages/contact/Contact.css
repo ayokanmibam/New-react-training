@@ -1,0 +1,94 @@
+.contact-cointainer{
+background-color: #414A9D;
+    height: 150vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 82px;
+   
+}
+
+.contact-inner{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 0px;
+    margin-top: 0px;
+    background-color: #4E7BC5;
+
+   
+}
+
+.contact-input{
+    width: 80%;
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    
+}
+
+.help-text{
+    font-size: 29px;
+    color: white;
+}
+
+.help-text1{
+    font-size: 49px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.input-1{
+    width: 40%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    background-color:transparent;
+    border: 1px  solid #b8b9bb;
+    justify-content:left;
+    align-items: flex-start;
+    border-color: whitesmoke;
+    padding: 45px;
+    padding-top: 0px;
+    margin: 0px;
+    color: white;
+    gap:1px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact-name{
+    width: 100%;
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #7FA0D5;
+    padding: 5px;
+}
+
+.contact-text{
+    width: 100%;
+    height: 140px;
+      border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #7FA0D5;
+    padding: 5px;
+}
+
+.contact-btn{
+    width: 100%;
+    height: 60px;
+    color: #414A9D;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ECC115;
+    border: 0px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.contact-left{
+    width: 70%;
+}

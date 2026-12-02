@@ -1,0 +1,57 @@
+.homecard-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color:#F8F9FA;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.home-container-inner{
+    width: 90%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 17px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+.card-wrap{
+    width: 90%;
+    height: inherit;
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+
+}
+.homecard-inner{
+    width: 250px;
+    height: 250px;
+    display: flex;
+    border-radius: 5px;
+    background-color: #F8F9FA;
+    font-size: 12px;
+    box-shadow: 1px 1px 5px;
+   border: 0.5px solid whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    padding: 5px;
+}
+
+.p-tag{
+    font-size: 15px;
+    line-height: 1.3;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.book-logo{width: 20%;
+background-color: #EFF6FF;
+border-radius: 60px;}

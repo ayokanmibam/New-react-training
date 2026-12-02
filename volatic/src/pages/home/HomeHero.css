@@ -1,0 +1,126 @@
+.hero-container{
+    width: 100%;
+    height: 100vh;
+    background-color:#4648A1;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card{
+    width: 260px;
+    height: 540px;
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    border-radius: 20px;
+   
+
+}
+
+.card-head{
+    background-image: url(../../assets/PERSONAL-EFFECTIVENESS-IN-BUSINESS-AND-WORKPLACE_eb2d30cb.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width:95%;
+    height: 85vh;
+    height: 350px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color:aqua;
+    display: flex;
+    justify-content: right;
+    padding-right: 15px;
+    padding-top: 10px;
+}
+
+.card-head2{
+    background-image: url(../../assets/file_0000000061108243af1d4de126335707_f5a0e9ee.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width:95%;
+    height: 85vh;
+    height: 350px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color:aqua;
+    display: flex;
+    justify-content: right;
+    padding-right: 15px;
+    padding-top: 10px;
+}
+
+.card-head3{
+    background-image: url(../../assets/file2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width:95%;
+    height: 85vh;
+    height: 350px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color:aqua;
+    display: flex;
+    justify-content: right;
+    padding-right: 15px;
+    padding-top: 10px;
+}
+
+.card-head4{
+    background-image: url(../../assets/ChatGPT_Image_Aug_26_2026_10_27_31_AM_1c580a63.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width:95%;
+    height: 85vh;
+    height: 350px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color:aqua;
+    display: flex;
+    justify-content: right;
+    padding-right: 15px;
+    padding-top: 10px;
+}
+
+.btn-card{
+    background-color: #00C950;
+    width: 90px;
+    height: 30px;
+    border: 0px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 650;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.card-bottom{
+     width: 97%;
+     padding-left: 10px;
+     background-color: white;
+      border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.text-bottom{
+    font-size: 18px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color: rgb(139, 121, 121);
+   
+}
+
+.offer-btn{
+    width: 80px;
+    height: 25px;
+    border: 0px;
+    border-radius: 20px;
+    background-color: #F3E8FF;
+    color: #A35CE2;
+    font-weight: 600;
+}
